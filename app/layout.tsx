@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense, type ReactNode } from "react";
 
+import "@/styles/base.css";
 import "@/app/globals.css";
 
 import { BannerGaEvents } from "@/components/analytics/banner-ga-events";
@@ -116,10 +117,6 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Oswald:wght@700&display=swap"
-        />
-        <link
-          rel="stylesheet"
-          href="https://is4.fwrdassets.com/fw_4653ebc37119b026a2595fd10e8f3b6dd89bfaad/fw_src/main/dist/chrome.css"
         />
       </head>
       <body>

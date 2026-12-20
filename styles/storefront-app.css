@@ -1538,6 +1538,40 @@
   }
 }
 
+/* Featured Items: swipe/scroll carousel, no arrows. The mobile block below overrides sizing. */
+.vh-home-page__featured-shell .g.n-block-grid--4.product-grids.js-product-opt-view {
+  flex-wrap: nowrap;
+  gap: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+}
+
+.vh-home-page__featured-shell .js-product-opt-view.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  user-select: none;
+}
+
+.vh-home-page__featured-shell .js-product-opt-view.is-dragging img {
+  pointer-events: none;
+}
+
+.vh-home-page__featured-shell .g.n-block-grid--4.product-grids.js-product-opt-view::-webkit-scrollbar {
+  display: none;
+}
+
+.vh-home-page__featured-shell .g.n-block-grid--4.product-grids.js-product-opt-view > .gc {
+  /* Item = image width (321px, see .product-grids__link), so wide screens don't open big gaps.
+     It slides once the items overflow the row. */
+  flex: 0 0 321px;
+  width: auto;
+  scroll-snap-align: start;
+}
+
 @media (max-width: 768px) {
   .storefront-app-view {
     padding: 0.85rem 0 2.75rem;

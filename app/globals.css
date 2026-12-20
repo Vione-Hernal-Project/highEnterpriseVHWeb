@@ -3331,6 +3331,7 @@ textarea {
   gap: clamp(1.75rem, 4vw, 3.5rem);
   min-height: 60px;
   padding-block: 0 0.12rem;
+  margin-bottom: 1rem; /* space under the VIONE HERNAL wordmark */
 }
 
 .vh-header-balance__nav {
